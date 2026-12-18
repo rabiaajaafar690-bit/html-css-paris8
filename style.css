@@ -1,0 +1,100 @@
+/* J'ai choisi une couleur claire pour toute la page. 
+pour mettre un fond agréable derrière le contenu. */
+body {
+    background-color: #c8bbbf;
+   
+}
+/* J'ai centré le grand titre en haut, et j'ai choisi une couleur foncée et une police
+différente pour qu'il soit bien visible. */
+h1 {
+    text-align: center;
+    color: #632d52;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* J'ai choisi une couleur rose clair et une police différente pour les petits titres
+pour les distinguer des paragraphes. */
+h2 {
+    color: #b55e85;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* J'ai choisi une police cursive pour les paragraphes et une taille de 17px 
+après plusieurs essaies pour que le texte soit agréable et facile à lire. J'ai aussi choisi une
+couleur foncée pour que le texte soit bien visible. */
+p {
+    font-family:cursive,sans-serif;
+    font-size: 17px;
+    color: #1e141a;
+}
+/*J'ai mis cette phrase en évidence avec span en ne couleur différente
+ parce que c'est le sujet de la page  (Annual Robotics Competition – ARC3)*/
+.important {
+    color: #b03060;
+}
+/* J'ai utilisé float: left pour placer le menu à gauche et j'ai choisis
+ une couleur de fond permet de distinguer le menu du reste de la page.
+ */
+.menu {
+    float: left;
+    background-color: #906373;
+    
+    
+}
+/* J'ai utilisé display: block pour placer chaque lien sur une ligne et 
+j'ai supprimé le soulignement avec text-decoration pour avoir un menu
+plus simple et plus propre ensuite j'ai choisi la couleur blanche pour que
+les liens soient visibles sur le fond violet. 
+La marge de 15px permet
+de créer un espace entre les différents liens du menu. */
+.menu a {
+    display: block;
+    text-decoration: none;
+    color: white;
+     margin: 15px;
+}
+/* J'ai utilisé hover pour ajouter un effet lorsque la souris passe
+sur un lien du menu.
+ Le lien devient souligné pour montrer à l'utilisateur
+qu'il peut cliquer dessus. */
+.menu a:hover {
+    text-decoration:underline;
+}
+/* J'ai placé la vidéo à droite avec float et  j'ai donné une largeur de 300px
+et centré le titre de la vidéo. */
+.video {
+    width: 300px;
+    float: right;
+    text-align: center;
+}
+/* Pour garder le texte au centre j'ai utilisé ces marges 
+pour laisser de la place au menu à gauche
+et à la vidéo à droite. */
+section {
+    margin: 30px 360px 30px 220px;
+}
+
+/* J'ai utilisé clear: both pour placer la section (Liens utiles)
+sous le menu et la vidéo qui utilisent float pour éviter que cette
+section se place à côté des éléments flottants. */
+.liens {
+    clear: both;
+}
+ /* J'ai utilisé cette classe pour mettre la première lettre(J) du premier paragraphe
+  en gros et pour placer cette lettre à gauche j'ai utilisé float ,en grande taille 
+de 90px pour la rendre plus visible avec une couleur différente,
+et j'ai utilisé line-height: 65px pour ajuster la hauteur de la
+lettre et éviter qu'elle prenne trop de place entre les lignes..*/
+.lettrine {
+    float: left;
+    font-size: 90px;
+    color: #b55e85;
+    line-height: 65px;
+}
+
+/* J'ai choisi cette règle pour donner la même taille aux deux images 300px de largeur et
+200px de hauteur pour avoir deux images de dimensions identiques.
+object-fit: cover permet de remplir cette taille sans déformer les images.*/
+.conteneur table img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
